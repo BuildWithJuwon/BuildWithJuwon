@@ -1,16 +1,151 @@
-## Hi there 👋
+# 👋 Hi, I'm Juwon
 
-<!--
-**BuildWithJuwon/BuildWithJuwon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Founder of BuildWithJuwon
 
-Here are some ideas to get you started:
+I help businesses work smarter through AI, automation, websites, and business communication systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My mission is to build practical solutions that eliminate repetitive work, improve productivity, and help businesses grow with confidence.
+
+---
+
+## 🚀 What I Build
+
+- 🤖 AI Automation
+- ⚙️ Workflow Automation
+- 🌐 Business Websites
+- 📈 CRM Automation
+- ☎️ Business Phone Systems
+- 🔗 API Integrations
+- 🧠 AI Agents
+
+---
+
+## 🛠️ Technologies & Tools
+
+- n8n
+- GoHighLevel
+- Make.com
+- HubSpot
+- OpenAI
+- Twilio
+- FreePBX
+- FusionPBX
+- Google Workspace
+- Slack
+- REST APIs
+- WordPress
+- Framer
+- Figma
+
+---
+
+## 📂 Current Projects
+
+🚧 AI Lead Qualification System
+
+🚧 Smart CRM Automation
+
+🚧 AI Receptionist
+
+🚧 Automation Library
+
+🚧 Business Phone Solutions
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced AI Agents
+- Scalable n8n Architectures
+- Enterprise Automation
+- Voice AI Systems
+- SaaS Development
+
+---
+
+## 🤝 Let's Connect
+
+🌐 LinkedIn
+
+📺 YouTube
+
+🐦 X
+
+💼 Fiverr
+
+> Building AI systems that save time.# 👋 Hi, I'm Juwon
+
+## Founder of BuildWithJuwon
+
+I help businesses work smarter through AI, automation, websites, and business communication systems.
+
+My mission is to build practical solutions that eliminate repetitive work, improve productivity, and help businesses grow with confidence.
+
+---
+
+## 🚀 What I Build
+
+- 🤖 AI Automation
+- ⚙️ Workflow Automation
+- 🌐 Business Websites
+- 📈 CRM Automation
+- ☎️ Business Phone Systems
+- 🔗 API Integrations
+- 🧠 AI Agents
+
+---
+
+## 🛠️ Technologies & Tools
+
+- n8n
+- GoHighLevel
+- Make.com
+- HubSpot
+- OpenAI
+- Twilio
+- FreePBX
+- FusionPBX
+- Google Workspace
+- Slack
+- REST APIs
+- WordPress
+- Framer
+- Figma
+
+---
+
+## 📂 Current Projects
+
+🚧 AI Lead Qualification System
+
+🚧 Smart CRM Automation
+
+🚧 AI Receptionist
+
+🚧 Automation Library
+
+🚧 Business Phone Solutions
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced AI Agents
+- Scalable n8n Architectures
+- Enterprise Automation
+- Voice AI Systems
+- SaaS Development
+
+---
+
+## 🤝 Let's Connect
+
+🌐 LinkedIn
+
+📺 YouTube
+
+🐦 X
+
+💼 Fiverr
+
+> Building AI systems that save time.
